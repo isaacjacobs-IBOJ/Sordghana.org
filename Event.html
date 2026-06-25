@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SORD Ghana | Sustainable Development</title>
+   <link rel="stylesheet" href="styles.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons (optional but nice) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+</head>
+<body>
+
+ <!-- Custom Cursors -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <!-- Particle Background Canvas -->
+    <canvas class="particles-canvas"></canvas>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container nav-flex">
+<header>     
+
+<header>
+  <a href="index.html">
+  <img src="cropped_circle_image.png" alt="SORD Logo" class="logo">
+  </a>
+</header>
+
+<div class="events-page fade-in">
+  <!-- Page Header with decorative elements -->
+  <div class="page-header" id="events">
+    <div class="header-content">
+      <h1>
+        <i class="fas fa-calendar-alt header-icon"></i>
+        Events & Programs
+      </h1>
+      <div class="header-decoration">
+        <span class="decoration-line"></span>
+        <span class="decoration-dot"></span>
+        <span class="decoration-line"></span>
+      </div>
+      <p class="header-subtitle">Join us in making a difference across rural communities</p>
+    </div>
+    <a href="index.html" class="back-link glass-card">
+      <i class="fas fa-arrow-left"></i> Back to homepage
+    </a>
+  </div>
+
+  <!-- Enhanced Filter Bar -->
+  <div class="filter-bar glass-card">
+    <div class="filter-tabs">
+      <span class="filter-tab active" data-filter="all">All events</span>
+      <span class="filter-tab" data-filter="summit">Summits</span>
+      <span class="filter-tab" data-filter="health">Health</span>
+      <span class="filter-tab" data-filter="agriculture">Agriculture</span>
+      <span class="filter-tab" data-filter="workshop">Workshops</span>
+      <span class="filter-tab" data-filter="water">Water & Sanitation</span>
+    </div>
+    <div class="search-box-wrapper">
+      <div class="search-box">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" placeholder="Search events by keyword, location..." value="">
+        <button class="search-btn" disabled>
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Featured Event with enhanced visuals -->
+  <div class="featured-event glass-card">
+    <div class="featured-content">
+      <div class="featured-badge">
+        <i class="fas fa-star"></i> Featured Event
+      </div>
+      <span class="featured-date">
+        <i class="far fa-calendar-check"></i> No date yet
+      </span>
+      <h2>No featured event yet.</h2>
+      <p class="featured-desc">Description.</p>
+      <div class="featured-stats">
+        <span><i class="fas fa-users"></i> Unknown Attendees</span>
+        <span><i class="fas fa-chalkboard-teacher"></i> Unknown Speakers</span>
+        <span><i class="fas fa-microscope"></i> Unknown Exhibitions</span>
+      </div>
+      <button class="featured-btn">
+        <i class="fas fa-ticket-alt"></i> Register Interest
+        <i class="fas fa-arrow-right btn-arrow"></i>
+      </button>
+    </div>
+    <div class="featured-image">
+      <div class="floating-elements">
+        <img src=""alt"No image yet">
+      </div>
+      <div class="image-overlay"></div>
+    </div>
+  </div>
+
+  <!-- Events Counter -->
+  <div class="events-counter">
+    <span class="counter-number">0</span>
+    <span class="counter-label">Upcoming Events</span>
+    <span class="counter-badge">Unknown amout this month</span>
+  </div>
+
+  <!-- Enhanced Events Grid -->
+  <div class="events-grid">
+    <!-- Rural Education Summit -->
+    <div class="event-card glass-card" data-category="summit">
+      <div class="event-card-inner">
+        <div class="event-card-front">
+          <div class="event-media">
+            <span class="event-badge education">📚 Education</span>
+            <div class="event-media-overlay"></div>
+          </div>
+          <div class="event-content">
+            <div class="event-date">
+              <i class="far fa-calendar"></i>
+              <span>Mar 15, 2026 · 9:00 AM</span>
+            </div>
+            <h3>Rural Education Summit</h3>
+            <p class="event-desc">Annual conference on rural education challenges and solutions. Keynotes, panels, networking.</p>
+            <div class="event-meta">
+              <div class="event-location">
+                <i class="fas fa-map-pin"></i>
+                <span>Makueni</span>
+              </div>
+              <div class="event-attendees">
+                <i class="fas fa-user-check"></i>
+                <span>124 attending</span>
+              </div>
+            </div>
+            <div class="event-footer">
+              <a href="#" class="event-cta">
+                View Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Community Health Campaign -->
+    <div class="event-card glass-card" data-category="health">
+      <div class="event-card-inner">
+        <div class="event-card-front">
+          <div class="event-media">
+            <span class="event-badge health">🏥 Health</span>
+            <div class="event-media-overlay"></div>
+          </div>
+          <div class="event-content">
+            <div class="event-date">
+              <i class="far fa-calendar"></i>
+              <span>Apr 22, 2026 · 8:30 AM</span>
+            </div>
+            <h3>Community Health Campaign</h3>
+            <p class="event-desc">Malaria prevention and health education outreach. Free mosquito nets & screening.</p>
+            <div class="event-meta">
+              <div class="event-location">
+                <i class="fas fa-map-pin"></i>
+                <span>Kilifi County</span>
+              </div>
+              <div class="event-attendees">
+                <i class="fas fa-user-check"></i>
+                <span>89 attending</span>
+              </div>
+            </div>
+            <div class="event-footer">
+              <a href="#" class="event-cta">
+                View Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Agriculture Training Workshop -->
+    <div class="event-card glass-card" data-category="agriculture">
+      <div class="event-card-inner">
+        <div class="event-card-front">
+          <div class="event-media">
+            <span class="event-badge farming">🌱 Farming</span>
+            <div class="event-media-overlay"></div>
+          </div>
+          <div class="event-content">
+            <div class="event-date">
+              <i class="far fa-calendar"></i>
+              <span>May 10, 2026 · 10:00 AM</span>
+            </div>
+            <h3>Agriculture Training Workshop</h3>
+            <p class="event-desc">Sustainable farming techniques for rural farmers — soil health, water management.</p>
+            <div class="event-meta">
+              <div class="event-location">
+                <i class="fas fa-map-pin"></i>
+                <span>Trans Nzoia</span>
+              </div>
+              <div class="event-attendees">
+                <i class="fas fa-user-check"></i>
+                <span>156 attending</span>
+              </div>
+            </div>
+            <div class="event-footer">
+              <a href="#" class="event-cta">
+                View Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Water & Sanitation Symposium -->
+    <div class="event-card glass-card" data-category="water">
+      <div class="event-card-inner">
+        <div class="event-card-front">
+          <div class="event-media">
+            <span class="event-badge water">💧 Water</span>
+            <div class="event-media-overlay"></div>
+          </div>
+          <div class="event-content">
+            <div class="event-date">
+              <i class="far fa-calendar"></i>
+              <span>Jun 18, 2026 · 9:30 AM</span>
+            </div>
+            <h3>Water & Sanitation Symposium</h3>
+            <p class="event-desc">Community-led water projects and hygiene infrastructure for arid regions.</p>
+            <div class="event-meta">
+              <div class="event-location">
+                <i class="fas fa-map-pin"></i>
+                <span>Turkana</span>
+              </div>
+              <div class="event-attendees">
+                <i class="fas fa-user-check"></i>
+                <span>67 attending</span>
+              </div>
+            </div>
+            <div class="event-footer">
+              <a href="#" class="event-cta">
+                View Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Women in Agribusiness -->
+    <div class="event-card glass-card" data-category="agriculture">
+      <div class="event-card-inner">
+        <div class="event-card-front">
+          <div class="event-media">
+            <span class="event-badge women">👩🏿‍🌾 Women</span>
+            <div class="event-media-overlay"></div>
+          </div>
+          <div class="event-content">
+            <div class="event-date">
+              <i class="far fa-calendar"></i>
+              <span>Jul 4, 2026 · 11:00 AM</span>
+            </div>
+            <h3>Women in Agribusiness</h3>
+            <p class="event-desc">Empowering female farmers with market access and financial skills.</p>
+            <div class="event-meta">
+              <div class="event-location">
+                <i class="fas fa-map-pin"></i>
+                <span>Meru</span>
+              </div>
+              <div class="event-attendees">
+                <i class="fas fa-user-check"></i>
+                <span>92 attending</span>
+              </div>
+            </div>
+            <div class="event-footer">
+              <a href="#" class="event-cta">
+                View Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Digital Literacy Caravan -->
+    <div class="event-card glass-card" data-category="workshop">
+      <div class="event-card-inner">
+        <div class="event-card-front">
+          <div class="event-media">
+            <span class="event-badge tech">📡 Tech</span>
+            <div class="event-media-overlay"></div>
+          </div>
+          <div class="event-content">
+            <div class="event-date">
+              <i class="far fa-calendar"></i>
+              <span>Aug 12, 2026 · 1:00 PM</span>
+            </div>
+            <h3>Digital Literacy Caravan</h3>
+            <p class="event-desc">Mobile workshops on internet safety, e‑learning and basic coding.</p>
+            <div class="event-meta">
+              <div class="event-location">
+                <i class="fas fa-map-pin"></i>
+                <span>Bungoma</span>
+              </div>
+              <div class="event-attendees">
+                <i class="fas fa-user-check"></i>
+                <span>78 attending</span>
+              </div>
+            </div>
+            <div class="event-footer">
+              <a href="#" class="event-cta">
+                View Details <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Past Events Section -->
+  <div class="past-events-section glass-card">
+    <div class="section-title">
+      <i class="fas fa-history"></i>
+      <h3>Past Events (2025)</h3>
+      <span class="section-badge">Archive</span>
+    </div>
+    <div class="past-events-list">
+      <div class="past-event-row">
+        <div class="past-event-date">
+          <i class="far fa-calendar-alt"></i>
+          <span>Dec 2, 2025</span>
+        </div>
+        <div class="past-event-info">
+          <span class="past-event-title">Rural Teacher Awards</span>
+          <span class="past-event-location">Nairobi</span>
+        </div>
+        <span class="past-event-status completed">Completed</span>
+      </div>
+      <div class="past-event-row">
+        <div class="past-event-date">
+          <i class="far fa-calendar-alt"></i>
+          <span>Nov 15, 2025</span>
+        </div>
+        <div class="past-event-info">
+          <span class="past-event-title">Harvest & Seed Fair</span>
+          <span class="past-event-location">Kisumu</span>
+        </div>
+        <span class="past-event-status archived">Archived</span>
+      </div>
+      <div class="past-event-row">
+        <div class="past-event-date">
+          <i class="far fa-calendar-alt"></i>
+          <span>Oct 7, 2025</span>
+        </div>
+        <div class="past-event-info">
+          <span class="past-event-title">Mental Health Caravan</span>
+          <span class="past-event-location">Mombasa</span>
+        </div>
+        <span class="past-event-status completed">Completed</span>
+      </div>
+    </div>
+    <a href="#" class="view-archive-link">
+      View Full Archive <i class="fas fa-arrow-right"></i>
+    </a>
+  </div>
+
+  <!-- Enhanced Pagination -->
+  <div class="pagination glass-card">
+    <button class="page-btn prev" disabled>
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="page-btn active">1</button>
+    <button class="page-btn">2</button>
+    <button class="page-btn">3</button>
+    <span class="page-dots">...</span>
+    <button class="page-btn">8</button>
+    <button class="page-btn next">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- Newsletter Signup -->
+  <div class="events-newsletter glass-card">
+    <div class="newsletter-content">
+      <i class="fas fa-envelope-open-text newsletter-icon"></i>
+      <div class="newsletter-text">
+        <h4>Stay Updated</h4>
+        <p>Get notified about new events and programs</p>
+      </div>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" class="newsletter-input">
+        <button type="submit" class="newsletter-submit">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<footer id="contact" class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>SORD Ghana</h3>
+      <p>Building sustainable futures for rural communities.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+    </div>
+
+    <div class="fade-in">
+                <h4>Programs</h4>
+                <ul>
+                    <li><a href="#education">Education Support</a></li>
+                    <li><a href="#rural-dev">Rural Development</a></li>
+                    <li><a href="#health">Healthcare Services</a></li>
+                    <li><a href="#water">Water & Sanitation</a></li>
+                    <li><a href="#mooc">MOOC Programme</a></li>
+                </ul>
+            </div>
+
+             <div class="fade-in">
+                <h4>Contact Information</h4>
+                <p>Email: info@sbosdghana.org</p>
+                <p>Phone: +233 244961632</p>
+                <p>Postadres: <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0xfdbbd604b7b2f5d:0xef0827297e22c385?sa=X&ved=1t:8290&ictx=111">P.O. Box F.N.T. 621, Kumasi, Ashanti Region, Ghana.</a></p>
+
+     <div class="social-links">
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">📸</a>
+                    <a href="#" class="social-icon">📧</a>
+                </div>
+            </div>
+        </div>
+
+  <p class="copyright">
+    © 2026 SORD Ghana. All Rights Reserved.by-Isaac Basoah
+  </p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
